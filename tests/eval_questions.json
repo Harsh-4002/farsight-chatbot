@@ -1,0 +1,86 @@
+[
+  {
+    "question": "What services does Farsight Africa offer?",
+    "expected_url": "https://farsightafrica.com/services/service-overview/"
+  },
+  {
+    "question": "Who is the CEO?",
+    "expected_url": "https://farsightafrica.com/about-us/leadership-team/"
+  },
+  {
+    "question": "Who is the chief operating officer?",
+    "expected_url": "https://farsightafrica.com/about-us/leadership-team/"
+  },
+  {
+    "question": "Do you help governments collect taxes?",
+    "expected_url": "https://farsightafrica.com/services/technology-innovation/"
+  },
+  {
+    "question": "What is ITAS?",
+    "expected_url": "https://farsightafrica.com/services/technology-innovation/"
+  },
+  {
+    "question": "What is Hornswitch?",
+    "expected_url": "https://farsightafrica.com/services/technology-innovation/"
+  },
+  {
+    "question": "Do you do security sector reform?",
+    "expected_url": "https://farsightafrica.com/services/public-sector-advisory/"
+  },
+  {
+    "question": "Can you help with HR and recruitment?",
+    "expected_url": "https://farsightafrica.com/services/public-sector-advisory/"
+  },
+  {
+    "question": "Do you run social media campaigns?",
+    "expected_url": "https://farsightafrica.com/services/strategic-communication/"
+  },
+  {
+    "question": "How does your media monitoring work?",
+    "expected_url": "https://farsightafrica.com/services/strategic-communication/"
+  },
+  {
+    "question": "Do you do monitoring and evaluation?",
+    "expected_url": "https://farsightafrica.com/services/me-research-and-learning/"
+  },
+  {
+    "question": "Which countries do you work in?",
+    "expected_url": "https://farsightafrica.com/"
+  },
+  {
+    "question": "Who are your clients?",
+    "expected_url": "https://farsightafrica.com/clients-case-studies/clients/"
+  },
+  {
+    "question": "What is your mission?",
+    "expected_url": "https://farsightafrica.com/about-us/mission-vision-culture/"
+  },
+  {
+    "question": "Where is your office in Mogadishu?",
+    "expected_url": "https://farsightafrica.com/contact-us/"
+  },
+  {
+    "question": "How do I apply for a job?",
+    "expected_url": "https://farsightafrica.com/contact-us/"
+  },
+  {
+    "question": "What did you do for the National Development Plan in Somalia?",
+    "expected_url": "https://farsightafrica.com/2021/11/30/communication-services-for-the-national-development-plan-ndp-9/"
+  },
+  {
+    "question": "Tell me about your gender research for UNICEF",
+    "expected_url": "https://farsightafrica.com/2021/11/29/gender-dimensions-in-affected-communities-related-to-unicef-somalia-interventions/"
+  },
+  {
+    "question": "What does Farsight Africa Group do?",
+    "expected_url": "https://farsightafrica.com/about-us/get-to-know-us/"
+  },
+  {
+    "question": "Does Farsight work in Kenya?",
+    "expected_url": "https://farsightafrica.com/"
+  },
+  {
+    "question": "Who founded Farsight Africa?",
+    "expected_url": "https://farsightafrica.com/about-us/leadership-team/"
+  }
+]

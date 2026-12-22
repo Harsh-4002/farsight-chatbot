@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatbot Demo</title>
+  <style>
+    body { margin: 0; font: 16px/1.6 Inter, "Segoe UI", system-ui, sans-serif; color: #1f2733; background: #f7f8fb; }
+    header { background: #253a6e; color: #fff; padding: 18px 24px; border-bottom: 4px solid #f68523; }
+    header strong { font-size: 20px; letter-spacing: .5px; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px 120px; }
+    h1 { color: #253a6e; margin-top: 0; }
+    .card { background: #fff; border: 1px solid #e4e7ec; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
+    code { background: #eef1f6; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+    li { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <header><strong>FARSIGHT</strong> AFRICA GROUP · <span style="opacity:.8">chatbot test page</span></header>
+  <main>
+    <h1>Chatbot test page</h1>
+    <p>This page stands in for the Farsight Africa website. Click the round button in the
+      bottom-right corner to open the assistant.</p>
+    <div class="card">
+      <strong>Things to try</strong>
+      <ul>
+        <li>What services do you offer?</li>
+        <li>Who is the CEO? → then: <em>What is his background?</em></li>
+        <li>Which countries do you work in? → then: <em>What projects have you done in the second one?</em></li>
+        <li>How can I contact your Nairobi office? (phone and email become links)</li>
+        <li>What is your annual revenue? (should say it doesn't know)</li>
+        <li>Reload the page: the conversation stays (sessionStorage). The ↻ button starts over.</li>
+        <li>Narrow the window below 480px to see the full-screen mobile layout.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <strong>How it's added to a site</strong>
+      <p>One line before <code>&lt;/body&gt;</code>:</p>
+      <code>&lt;script src="https://&lt;api-host&gt;/static/widget.js" defer&gt;&lt;/script&gt;</code>
+    </div>
+  </main>
+
+  <!-- the widget: same origin as the API here, so no data-api needed -->
+  <script src="/static/widget.js" defer></script>
+</body>
+</html>

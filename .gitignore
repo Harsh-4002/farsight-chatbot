@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/*.json
+data/processed/*.json
+data/raw/html/
+data/chroma/
+.DS_Store

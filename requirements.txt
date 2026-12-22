@@ -1,0 +1,14 @@
+requests>=2.31
+beautifulsoup4>=4.12
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+pytest>=8.0
+google-genai>=2.25
+chromadb>=1.5
+fastapi>=0.141
+uvicorn[standard]>=0.53
+httpx2>=2.13                # FastAPI TestClient (tests only)
+
+
+# uvicorn app.api.main:app --reload
